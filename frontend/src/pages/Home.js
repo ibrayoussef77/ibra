@@ -32,7 +32,7 @@ const Home = () => {
               <div className="relative">
                 <div className="w-24 h-24 rounded-2xl bg-gradient-to-br from-purple-100 to-purple-200 flex items-center justify-center shadow-lg">
                   <img 
-                    src="https://customer-assets.emergentagent.com/job_digital-hub-27/artifacts/794whwjy_accent1.png" 
+                    src="/logo.png" 
                     alt="CoreSY Hub" 
                     className="w-16 h-16 object-contain"
                   />
