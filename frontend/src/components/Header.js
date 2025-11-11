@@ -26,7 +26,7 @@ const Header = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 text-xl font-bold">
             <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-purple-100 to-purple-200 flex items-center justify-center">
-              <span className="text-purple-700 font-bold text-lg">CS</span>
+              <img src="/logo.png" alt="CoreSY Hub" className="w-6 h-6 object-contain" />
             </div>
             <span className="hidden sm:inline text-gray-900">CoreSY Hub</span>
           </Link>
