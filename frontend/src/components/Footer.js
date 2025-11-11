@@ -31,7 +31,7 @@ const Footer = () => {
           <div className="space-y-4">
             <div className="flex items-center gap-2">
               <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-purple-100 to-purple-200 flex items-center justify-center">
-                <span className="text-purple-700 font-bold text-lg">CS</span>
+                <img src="/logo.png" alt="CoreSY Hub" className="w-6 h-6 object-contain" />
               </div>
               <span className="text-xl font-bold text-gray-900">CoreSY Hub</span>
             </div>
