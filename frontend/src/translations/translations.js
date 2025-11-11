@@ -1,0 +1,352 @@
+export const translations = {
+  ar: {
+    nav: {
+      home: 'الرئيسية',
+      about: 'من نحن',
+      services: 'خدماتنا',
+      platform: 'المنصة',
+      contact: 'تواصل معنا',
+      careers: 'الوظائف',
+      privacy: 'سياسة الخصوصية',
+      terms: 'شروط الاستخدام'
+    },
+    hero: {
+      tagline: 'حيث تتحول الأفكار إلى واقع',
+      description: 'في CoreSY Hub نجمع بين الإبداع والتكنولوجيا لبناء حلول رقمية حديثة تسهّل حياة الأفراد وتدعم تطور الشركات والمؤسسات في سوريا والعالم.',
+      cta: 'ابدأ الآن'
+    },
+    about: {
+      title: 'من نحن',
+      companyTitle: 'نبذة عن الشركة',
+      companyDesc: 'شركة CoreSY Hub هي مركز تقني متكامل يقدّم حلولًا رقمية متطورة في مجالات البرمجة، الذكاء الاصطناعي، البنية السحابية، وتحليل البيانات، بهدف تحديث نمط الحياة في سوريا وربط المجتمع بالتقنيات الحديثة.',
+      visionTitle: 'رؤيتنا',
+      vision: 'أن نكون القوة التقنية التي تسهم في تحديث نمط الحياة في سوريا، من خلال دمج التكنولوجيا في تفاصيل الحياة اليومية للأفراد والشركات والمؤسسات لجعلها أكثر سهولة وفاعلية.',
+      missionTitle: 'رسالتنا',
+      mission: 'تمكين المؤسسات والأفراد من التحول الرقمي الكامل عبر حلول تقنية ذكية وموثوقة تُصمم وفق احتياجاتهم الفعلية.',
+      valuesTitle: 'قيمنا',
+      faqTitle: 'الأسئلة الشائعة'
+    },
+    values: [
+      { title: 'الابتكار', desc: 'نسعى لتقديم أفكار جديدة تصنع الفرق.' },
+      { title: 'الشفافية', desc: 'نلتزم بالوضوح في كل تعامل.' },
+      { title: 'الجودة', desc: 'نضمن التميز في جميع خدماتنا.' },
+      { title: 'الاستدامة', desc: 'نؤمن بالتطوير المستمر والنتائج طويلة الأمد.' },
+      { title: 'التعاون', desc: 'ننجح معًا عبر الشراكات الفعّالة.' },
+      { title: 'المسؤولية', desc: 'نستخدم التقنية لخدمة الإنسان والمجتمع.' }
+    ],
+    faq: [
+      { q: 'ما هي CoreSY Hub؟', a: 'شركة تقنية سورية تقدم حلولًا رقمية متكاملة للأفراد والمؤسسات.' },
+      { q: 'ما هي CoreSY Platform؟', a: 'منصة تطبيقات ذكية تضم مجموعة من الحلول الرقمية المتخصصة.' },
+      { q: 'هل تقدمون خدمات للشركات الصغيرة؟', a: 'نعم، نخدم جميع أحجام الأعمال، من المشاريع الناشئة إلى المؤسسات الكبرى.' },
+      { q: 'أين يقع مقر الشركة؟', a: 'في محافظة اللاذقية – سوريا.' },
+      { q: 'كيف يمكن التواصل معكم؟', a: 'عبر نموذج الاتصال أو البريد الإلكتروني info@coresyhub.com' }
+    ],
+    services: {
+      title: 'خدماتنا',
+      intro: 'في CoreSY Hub نقدم مجموعة شاملة من الخدمات التقنية التي تساعد الأفراد والمؤسسات على دخول عالم التحول الرقمي بكفاءة وسهولة.',
+      learnMore: 'اكتشف المزيد'
+    },
+    servicesList: [
+      {
+        id: 'software-development',
+        title: 'تطوير البرمجيات',
+        titleEn: 'Software Development',
+        desc: 'تصميم وبرمجة تطبيقات ويب وموبايل وأنظمة مخصصة تلائم احتياجات كل عميل.',
+        longDesc: 'نقدم خدمات تطوير برمجيات شاملة تشمل تطبيقات الويب، تطبيقات الموبايل (iOS & Android)، وأنظمة مخصصة مصممة خصيصًا لتلبية احتياجات عملك. فريقنا من المطورين المحترفين يستخدم أحدث التقنيات والأدوات لضمان جودة وكفاءة عالية.',
+        features: ['تطبيقات ويب متجاوبة', 'تطبيقات موبايل أصلية وهجينة', 'أنظمة إدارة مخصصة', 'واجهات مستخدم حديثة']
+      },
+      {
+        id: 'ai-automation',
+        title: 'الذكاء الاصطناعي والأتمتة',
+        titleEn: 'AI & Automation',
+        desc: 'أنظمة ذكية لتحليل البيانات، أتمتة العمليات، وتحسين الكفاءة التشغيلية.',
+        longDesc: 'نوفر حلول ذكاء اصطناعي متقدمة تساعد في أتمتة العمليات، تحليل البيانات الضخمة، والتنبؤ بالاتجاهات المستقبلية. نستخدم تقنيات التعلم الآلي والتعلم العميق لبناء أنظمة ذكية تحسن من كفاءة عملك.',
+        features: ['معالجة اللغات الطبيعية', 'أنظمة التوصيات الذكية', 'أتمتة العمليات التجارية', 'تحليل تنبؤي']
+      },
+      {
+        id: 'cloud-infrastructure',
+        title: 'البنية السحابية',
+        titleEn: 'Cloud Infrastructure',
+        desc: 'إدارة واستضافة الأنظمة على خوادم سحابية آمنة وسريعة مع نسخ احتياطية وتوسّع تلقائي.',
+        longDesc: 'نقدم حلول البنية السحابية الشاملة بما في ذلك الاستضافة، الإدارة، والأمان. نعمل مع أفضل مزودي الخدمات السحابية لضمان موثوقية وأداء عالي لأنظمتك.',
+        features: ['استضافة سحابية مرنة', 'نسخ احتياطية تلقائية', 'توسع ديناميكي', 'مراقبة وصيانة مستمرة']
+      },
+      {
+        id: 'cybersecurity',
+        title: 'الأمن السيبراني',
+        titleEn: 'Cybersecurity',
+        desc: 'حماية الأنظمة والمعلومات من الهجمات الإلكترونية وضمان أمان البيانات.',
+        longDesc: 'نوفر خدمات أمن سيبراني متكاملة لحماية بياناتك وأنظمتك من التهديدات الإلكترونية. فريقنا المتخصص يعمل على تحديد الثغرات ووضع استراتيجيات دفاعية قوية.',
+        features: ['تقييم الثغرات الأمنية', 'حماية من الهجمات الإلكترونية', 'تشفير البيانات', 'مراقبة أمنية 24/7']
+      },
+      {
+        id: 'digital-transformation',
+        title: 'استشارات التحول الرقمي',
+        titleEn: 'Digital Transformation',
+        desc: 'مرافقة الشركات في رحلتها نحو الرقمنة عبر استراتيجيات وتدريب متكامل.',
+        longDesc: 'نساعد المؤسسات على التحول الرقمي الشامل من خلال استراتيجيات مخصصة، تدريب الفرق، وتنفيذ الحلول التقنية المناسبة لتحسين الأداء والكفاءة.',
+        features: ['تحليل احتياجات الأعمال', 'وضع استراتيجيات رقمية', 'تدريب الموظفين', 'إدارة التغيير']
+      },
+      {
+        id: 'data-analytics',
+        title: 'تحليل البيانات والذكاء التجاري',
+        titleEn: 'Data Analytics & BI',
+        desc: 'تحويل البيانات إلى قرارات دقيقة عبر تقارير ولوحات تحليلية ذكية.',
+        longDesc: 'نحول بياناتك إلى رؤى قابلة للتنفيذ من خلال أدوات تحليل متقدمة ولوحات معلومات تفاعلية. نساعدك على اتخاذ قرارات مبنية على البيانات.',
+        features: ['تقارير وتحليلات مخصصة', 'لوحات معلومات تفاعلية', 'تحليل البيانات الضخمة', 'توقعات واتجاهات']
+      },
+      {
+        id: 'platform-solutions',
+        title: 'حلول منصة CoreSY Platform',
+        titleEn: 'CoreSY Platform Solutions',
+        desc: 'منصة رقمية تضم خمسة تطبيقات ذكية متخصصة.',
+        longDesc: 'منصة CoreSY Platform هي مجموعة متكاملة من التطبيقات الذكية المصممة لخدمة قطاعات متعددة. كل تطبيق مصمم بعناية لتلبية احتياجات محددة بكفاءة عالية.',
+        features: ['CoreSY Care - الرعاية الصحية', 'CoreSY Beauty - التجميل', 'CoreSY Act - الفعاليات', 'CoreSY Pass - المطاعم والمقاهي', 'CoreSY Go - التوصيل واللوجستيات']
+      }
+    ],
+    platform: {
+      title: 'منصة CoreSY',
+      subtitle: 'حلول رقمية ذكية لمختلف القطاعات'
+    },
+    platformApps: [
+      {
+        id: 'care',
+        name: 'CoreSY Care',
+        desc: 'حلول رقمية متكاملة لقطاع الرعاية الصحية، تشمل إدارة المواعيد، السجلات الطبية، والاستشارات عن بُعد.'
+      },
+      {
+        id: 'beauty',
+        name: 'CoreSY Beauty',
+        desc: 'نظام شامل لإدارة مراكز التجميل والصالونات، يشمل الحجوزات، إدارة العملاء، ونقاط الولاء.'
+      },
+      {
+        id: 'act',
+        name: 'CoreSY Act',
+        desc: 'منصة متطورة لإدارة الفعاليات والأنشطة، من التخطيط والتسويق إلى التنفيذ والمتابعة.'
+      },
+      {
+        id: 'pass',
+        name: 'CoreSY Pass',
+        desc: 'حل متكامل للمطاعم والمقاهي والبارات يشمل الحجوزات، الطلبات، المدفوعات، ونظام نقاط الولاء.'
+      },
+      {
+        id: 'go',
+        name: 'CoreSY Go',
+        desc: 'نظام متقدم لخدمات التوصيل وإدارة عمليات النقل واللوجستيات بكفاءة وسرعة عالية.'
+      }
+    ],
+    contact: {
+      title: 'تواصل معنا',
+      subtitle: 'نحن هنا للإجابة على جميع استفساراتك',
+      name: 'الاسم',
+      email: 'البريد الإلكتروني',
+      subject: 'الموضوع',
+      message: 'الرسالة',
+      send: 'إرسال',
+      info: 'معلومات الاتصال',
+      location: 'اللاذقية – سوريا'
+    },
+    careers: {
+      title: 'انضم إلى فريقنا',
+      subtitle: 'ساهم في بناء مستقبل التكنولوجيا في سوريا',
+      desc: 'في CoreSY Hub، نبحث عن المواهب المبدعة والشغوفة بالتكنولوجيا. انضم إلينا وكن جزءًا من فريق يصنع الفرق في عالم التقنية.',
+      sendCV: 'أرسل سيرتك الذاتية إلى',
+      positions: 'الوظائف المتاحة'
+    },
+    privacy: {
+      title: 'سياسة الخصوصية',
+      content: 'نحن في CoreSY Hub نحترم خصوصية مستخدمينا. لا نقوم بجمع أي بيانات شخصية إلا بعد موافقتك الصريحة، وتُستخدم فقط لتحسين خدماتنا. نضمن تخزين المعلومات بأمان وعدم مشاركتها مع أي طرف ثالث دون إذن مسبق. يمكنك التواصل معنا في أي وقت لطلب تعديل أو حذف بياناتك.'
+    },
+    terms: {
+      title: 'شروط الاستخدام',
+      items: [
+        'استخدام الموقع يعني الموافقة على جميع الشروط التالية.',
+        'لا تتحمل CoreSY Hub مسؤولية أي استخدام غير مصرح به للمحتوى.',
+        'يجوز للشركة تعديل محتوى الموقع أو خدماته دون إشعار مسبق.',
+        'جميع حقوق النشر والملكية الفكرية محفوظة لـ CoreSY Hub.',
+        'يُمنع نسخ أو إعادة نشر أي محتوى دون إذن كتابي مسبق.'
+      ]
+    },
+    footer: {
+      tagline: 'Where Ideas Take Shape',
+      quickLinks: 'روابط سريعة',
+      followUs: 'تابعنا',
+      rights: '© 2025 جميع الحقوق محفوظة لـ CoreSY Hub'
+    }
+  },
+  en: {
+    nav: {
+      home: 'Home',
+      about: 'About Us',
+      services: 'Services',
+      platform: 'Platform',
+      contact: 'Contact',
+      careers: 'Careers',
+      privacy: 'Privacy Policy',
+      terms: 'Terms of Use'
+    },
+    hero: {
+      tagline: 'Where Ideas Take Shape',
+      description: 'At CoreSY Hub, we combine creativity and technology to build modern digital solutions that simplify lives and support the development of companies and institutions in Syria and worldwide.',
+      cta: 'Get Started'
+    },
+    about: {
+      title: 'About Us',
+      companyTitle: 'About the Company',
+      companyDesc: 'CoreSY Hub is an integrated technical center that provides advanced digital solutions in programming, artificial intelligence, cloud infrastructure, and data analysis, aiming to modernize lifestyle in Syria and connect the community with modern technologies.',
+      visionTitle: 'Our Vision',
+      vision: 'To be the technical force that contributes to modernizing lifestyle in Syria by integrating technology into the daily life details of individuals, companies, and institutions to make them easier and more effective.',
+      missionTitle: 'Our Mission',
+      mission: 'Empowering institutions and individuals for complete digital transformation through smart and reliable technical solutions designed according to their actual needs.',
+      valuesTitle: 'Our Values',
+      faqTitle: 'Frequently Asked Questions'
+    },
+    values: [
+      { title: 'Innovation', desc: 'We strive to deliver new ideas that make a difference.' },
+      { title: 'Transparency', desc: 'We commit to clarity in every interaction.' },
+      { title: 'Quality', desc: 'We ensure excellence in all our services.' },
+      { title: 'Sustainability', desc: 'We believe in continuous development and long-term results.' },
+      { title: 'Collaboration', desc: 'We succeed together through effective partnerships.' },
+      { title: 'Responsibility', desc: 'We use technology to serve people and society.' }
+    ],
+    faq: [
+      { q: 'What is CoreSY Hub?', a: 'A Syrian technology company providing integrated digital solutions for individuals and institutions.' },
+      { q: 'What is CoreSY Platform?', a: 'A smart applications platform that includes a collection of specialized digital solutions.' },
+      { q: 'Do you provide services for small businesses?', a: 'Yes, we serve all business sizes, from startups to large enterprises.' },
+      { q: 'Where is the company located?', a: 'In Lattakia Governorate – Syria.' },
+      { q: 'How can we contact you?', a: 'Through the contact form or email info@coresyhub.com' }
+    ],
+    services: {
+      title: 'Our Services',
+      intro: 'At CoreSY Hub, we offer a comprehensive range of technical services that help individuals and institutions enter the world of digital transformation with efficiency and ease.',
+      learnMore: 'Learn More'
+    },
+    servicesList: [
+      {
+        id: 'software-development',
+        title: 'Software Development',
+        titleEn: 'Software Development',
+        desc: 'Design and programming of web and mobile applications and custom systems that suit each client\'s needs.',
+        longDesc: 'We provide comprehensive software development services including web applications, mobile applications (iOS & Android), and custom systems designed specifically to meet your business needs. Our team of professional developers uses the latest technologies and tools to ensure high quality and efficiency.',
+        features: ['Responsive Web Applications', 'Native and Hybrid Mobile Apps', 'Custom Management Systems', 'Modern User Interfaces']
+      },
+      {
+        id: 'ai-automation',
+        title: 'AI & Automation',
+        titleEn: 'AI & Automation',
+        desc: 'Smart systems for data analysis, process automation, and operational efficiency improvement.',
+        longDesc: 'We provide advanced artificial intelligence solutions that help automate processes, analyze big data, and predict future trends. We use machine learning and deep learning techniques to build smart systems that improve your business efficiency.',
+        features: ['Natural Language Processing', 'Smart Recommendation Systems', 'Business Process Automation', 'Predictive Analytics']
+      },
+      {
+        id: 'cloud-infrastructure',
+        title: 'Cloud Infrastructure',
+        titleEn: 'Cloud Infrastructure',
+        desc: 'Management and hosting of systems on secure and fast cloud servers with backups and automatic scaling.',
+        longDesc: 'We provide comprehensive cloud infrastructure solutions including hosting, management, and security. We work with the best cloud service providers to ensure reliability and high performance for your systems.',
+        features: ['Flexible Cloud Hosting', 'Automatic Backups', 'Dynamic Scaling', 'Continuous Monitoring and Maintenance']
+      },
+      {
+        id: 'cybersecurity',
+        title: 'Cybersecurity',
+        titleEn: 'Cybersecurity',
+        desc: 'Protecting systems and information from cyber attacks and ensuring data security.',
+        longDesc: 'We provide comprehensive cybersecurity services to protect your data and systems from cyber threats. Our specialized team works to identify vulnerabilities and establish strong defensive strategies.',
+        features: ['Security Vulnerability Assessment', 'Cyber Attack Protection', 'Data Encryption', '24/7 Security Monitoring']
+      },
+      {
+        id: 'digital-transformation',
+        title: 'Digital Transformation Consulting',
+        titleEn: 'Digital Transformation',
+        desc: 'Accompanying companies on their digitization journey through integrated strategies and training.',
+        longDesc: 'We help organizations achieve comprehensive digital transformation through customized strategies, team training, and implementation of appropriate technical solutions to improve performance and efficiency.',
+        features: ['Business Needs Analysis', 'Digital Strategy Development', 'Employee Training', 'Change Management']
+      },
+      {
+        id: 'data-analytics',
+        title: 'Data Analytics & Business Intelligence',
+        titleEn: 'Data Analytics & BI',
+        desc: 'Transforming data into accurate decisions through reports and smart analytical dashboards.',
+        longDesc: 'We transform your data into actionable insights through advanced analytics tools and interactive dashboards. We help you make data-driven decisions.',
+        features: ['Custom Reports and Analytics', 'Interactive Dashboards', 'Big Data Analysis', 'Forecasts and Trends']
+      },
+      {
+        id: 'platform-solutions',
+        title: 'CoreSY Platform Solutions',
+        titleEn: 'CoreSY Platform Solutions',
+        desc: 'A digital platform with five specialized smart applications.',
+        longDesc: 'CoreSY Platform is an integrated suite of smart applications designed to serve multiple sectors. Each application is carefully designed to meet specific needs with high efficiency.',
+        features: ['CoreSY Care - Healthcare', 'CoreSY Beauty - Beauty Services', 'CoreSY Act - Events Management', 'CoreSY Pass - Restaurants & Cafes', 'CoreSY Go - Delivery & Logistics']
+      }
+    ],
+    platform: {
+      title: 'CoreSY Platform',
+      subtitle: 'Smart digital solutions for various sectors'
+    },
+    platformApps: [
+      {
+        id: 'care',
+        name: 'CoreSY Care',
+        desc: 'Integrated digital solutions for the healthcare sector, including appointment management, medical records, and remote consultations.'
+      },
+      {
+        id: 'beauty',
+        name: 'CoreSY Beauty',
+        desc: 'Comprehensive system for managing beauty centers and salons, including bookings, customer management, and loyalty points.'
+      },
+      {
+        id: 'act',
+        name: 'CoreSY Act',
+        desc: 'Advanced platform for managing events and activities, from planning and marketing to execution and follow-up.'
+      },
+      {
+        id: 'pass',
+        name: 'CoreSY Pass',
+        desc: 'Complete solution for restaurants, cafes, and bars including reservations, orders, payments, and loyalty points system.'
+      },
+      {
+        id: 'go',
+        name: 'CoreSY Go',
+        desc: 'Advanced system for delivery services and efficient management of transportation and logistics operations.'
+      }
+    ],
+    contact: {
+      title: 'Contact Us',
+      subtitle: 'We are here to answer all your inquiries',
+      name: 'Name',
+      email: 'Email',
+      subject: 'Subject',
+      message: 'Message',
+      send: 'Send',
+      info: 'Contact Information',
+      location: 'Lattakia – Syria'
+    },
+    careers: {
+      title: 'Join Our Team',
+      subtitle: 'Contribute to building the future of technology in Syria',
+      desc: 'At CoreSY Hub, we are looking for creative talents passionate about technology. Join us and be part of a team that makes a difference in the tech world.',
+      sendCV: 'Send your CV to',
+      positions: 'Available Positions'
+    },
+    privacy: {
+      title: 'Privacy Policy',
+      content: 'At CoreSY Hub, we respect the privacy of our users. We do not collect any personal data without your explicit consent, and it is used only to improve our services. We ensure secure storage of information and do not share it with any third party without prior permission. You can contact us at any time to request modification or deletion of your data.'
+    },
+    terms: {
+      title: 'Terms of Use',
+      items: [
+        'Using the website means agreeing to all the following terms.',
+        'CoreSY Hub is not responsible for any unauthorized use of the content.',
+        'The company may modify the website content or services without prior notice.',
+        'All copyrights and intellectual property are reserved for CoreSY Hub.',
+        'Copying or republishing any content without prior written permission is prohibited.'
+      ]
+    },
+    footer: {
+      tagline: 'Where Ideas Take Shape',
+      quickLinks: 'Quick Links',
+      followUs: 'Follow Us',
+      rights: '© 2025 All Rights Reserved to CoreSY Hub'
+    }
+  }
+};
