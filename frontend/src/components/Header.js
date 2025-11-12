@@ -15,6 +15,7 @@ const Header = () => {
     { path: '/services', label: t.nav.services },
     { path: '/about', label: t.nav.about },
     { path: '/faq', label: t.about.faqTitle },
+    { path: '/coresy-platform', label: language === 'ar' ? 'منصة CoreSY' : 'CoreSY Platform' },
     { path: '/contact', label: t.nav.contact }
   ];
 
