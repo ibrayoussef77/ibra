@@ -9,6 +9,7 @@ import Footer from "./components/Footer";
 import ScrollToTop from "./components/ScrollToTop";
 import Home from "./pages/Home";
 import About from "./pages/About";
+import FAQ from "./pages/FAQ";
 import Services from "./pages/Services";
 import ServiceDetail from "./pages/ServiceDetail";
 import Platform from "./pages/Platform";
