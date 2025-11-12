@@ -25,10 +25,9 @@ const Header = () => {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 text-xl font-bold">
-            <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-purple-100 to-purple-200 flex items-center justify-center">
-              <img src="/logo.png" alt="CoreSY Hub" className="w-6 h-6 object-contain" />
+            <div className="rounded-lg overflow-hidden">
+              <img src="/logo.png" alt="CoreSY Hub" className="w-32 h-10 object-contain" />
             </div>
-            <span className="hidden sm:inline text-gray-900">CoreSY Hub</span>
           </Link>
 
           {/* Desktop Navigation */}
