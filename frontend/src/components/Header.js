@@ -18,28 +18,6 @@ const Header = () => {
     { path: '/contact', label: t.nav.contact }
   ];
 
-  // Syrian Flag SVG
-  const SyrianFlag = () => (
-    <svg className="w-5 h-4" viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg">
-      <rect width="900" height="600" fill="#ce1126"/>
-      <rect width="900" height="400" fill="#fff"/>
-      <rect width="900" height="200" fill="#000"/>
-      <g fill="#007a3d">
-        <polygon points="200,300 250,200 300,300 250,250"/>
-        <polygon points="600,300 650,200 700,300 650,250"/>
-      </g>
-    </svg>
-  );
-
-  // USA Flag SVG
-  const USAFlag = () => (
-    <svg className="w-5 h-4" viewBox="0 0 7410 3900" xmlns="http://www.w3.org/2000/svg">
-      <rect width="7410" height="3900" fill="#b22234"/>
-      <path d="M0,450H7410m0,600H0m0,600H7410m0,600H0m0,600H7410m0,600H0" stroke="#fff" strokeWidth="300"/>
-      <rect width="2964" height="2100" fill="#3c3b6e"/>
-    </svg>
-  );
-
   return (
     <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b shadow-sm" style={{ borderBottomColor: '#d5cde4' }}>
       <div className="container mx-auto px-4">
