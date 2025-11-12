@@ -34,6 +34,7 @@ function App() {
               <Route path="/careers" element={<Careers />} />
               <Route path="/privacy" element={<Privacy />} />
               <Route path="/terms" element={<Terms />} />
+              <Route path="/disclaimer" element={<Disclaimer />} />
             </Routes>
           </main>
           <Footer />
