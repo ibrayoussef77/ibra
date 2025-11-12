@@ -14,7 +14,7 @@ const Header = () => {
     { path: '/', label: t.nav.home },
     { path: '/services', label: t.nav.services },
     { path: '/about', label: t.nav.about },
-    { path: '/about#faq', label: t.about.faqTitle },
+    { path: '/faq', label: t.about.faqTitle },
     { path: '/contact', label: t.nav.contact }
   ];
 
