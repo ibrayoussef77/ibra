@@ -209,12 +209,52 @@ export const translations = {
       { title: 'Collaboration', desc: 'We succeed together through effective partnerships.' },
       { title: 'Responsibility', desc: 'We use technology to serve people and society.' }
     ],
-    faq: [
-      { q: 'What is CoreSY Hub?', a: 'A Syrian technology company providing integrated digital solutions for individuals and institutions.' },
-      { q: 'What is CoreSY Platform?', a: 'A smart applications platform that includes a collection of specialized digital solutions.' },
-      { q: 'Do you provide services for small businesses?', a: 'Yes, we serve all business sizes, from startups to large enterprises.' },
-      { q: 'Where is the company located?', a: 'In Lattakia Governorate – Syria.' },
-      { q: 'How can we contact you?', a: 'Through the contact form or email info@coresyhub.com' }
+    faqCategories: [
+      {
+        category: 'General Questions',
+        questions: [
+          { q: 'What industries do you serve?', a: 'CoreSY Hub serves a wide range of industries — from technology companies and service organizations to commercial businesses — providing tailored digital solutions that improve efficiency and user experience.' },
+          { q: 'Do you work with small businesses or only large enterprises?', a: 'We collaborate with both startups and large organizations, offering flexible solutions that match the size and goals of each client.' },
+          { q: 'What makes CoreSY Hub different from other tech companies?', a: 'We stand out by transforming ideas into practical, real-world solutions. Our strength lies in combining innovation, high quality, and a deep understanding of local and regional markets. Our vision is to shape a smarter, more connected future.' },
+          { q: 'Do you provide services remotely or only on-site?', a: 'We offer both remote and on-site services, depending on project needs. Our teams use modern project management tools to ensure smooth collaboration and quality results.' }
+        ]
+      },
+      {
+        category: 'Our Services',
+        questions: [
+          { q: 'What types of system integration do you offer?', a: 'We specialize in integrating internal and external systems, including management platforms, databases, and cloud-based services to work seamlessly together.' },
+          { q: 'How secure are your cloud solutions?', a: 'Data security is our top priority. We use advanced encryption, multi-level access control, and continuous monitoring to protect our clients\' information.' },
+          { q: 'Can you help with digital transformation initiatives?', a: 'Absolutely. We assist businesses in planning and executing digital transformation strategies — from analysis and planning to full implementation.' },
+          { q: 'Do you develop mobile applications?', a: 'Yes, we build professional mobile apps for both iOS and Android, designed for performance, usability, and scalability.' }
+        ]
+      },
+      {
+        category: 'Process & Timeline',
+        questions: [
+          { q: 'How does your consulting process work?', a: 'Our process starts with understanding client goals, followed by analysis, design, development, and implementation — all supported by ongoing assistance after launch.' },
+          { q: 'What is the typical timeline for a project?', a: 'Timelines vary depending on project size and complexity, but we always provide clear milestones and transparent progress tracking.' },
+          { q: 'How do you ensure minimal disruption during implementation?', a: 'We plan each stage carefully and perform updates or integrations during low-traffic periods to minimize operational impact.' },
+          { q: 'Do you work with existing IT teams?', a: 'Yes, we often collaborate with in-house teams, offering complementary expertise and seamless integration without disrupting internal structures.' }
+        ]
+      },
+      {
+        category: 'Pricing & Support',
+        questions: [
+          { q: 'How do you structure your pricing?', a: 'Pricing depends on the type of service, project scope, and technical requirements. We focus on delivering fair, value-driven solutions.' },
+          { q: 'Do you offer post-implementation support?', a: 'Yes, we provide continuous technical support to maintain system performance and stability after delivery.' },
+          { q: 'What\'s included in your support packages?', a: 'Our support includes performance monitoring, security updates, bug fixes, and regular technical consultations.' },
+          { q: 'Do you provide training for our staff?', a: 'Yes, we offer tailored training sessions to help your team effectively use the delivered systems and tools.' }
+        ]
+      },
+      {
+        category: 'Technical Questions',
+        questions: [
+          { q: 'What technologies and platforms do you work with?', a: 'We work with modern technologies such as React, Next.js, Node.js, MySQL, and MongoDB, along with advanced cloud infrastructure.' },
+          { q: 'How do you handle data migration?', a: 'We perform secure, structured data migration with extensive testing to ensure integrity, consistency, and zero data loss.' },
+          { q: 'Can you integrate with legacy systems?', a: 'Yes, we have extensive experience integrating with older systems to ensure a smooth and gradual modernization process.' },
+          { q: 'How do you ensure system scalability?', a: 'We design every system with scalability in mind — enabling it to grow and adapt as your business expands.' }
+        ]
+      }
     ],
     services: {
       title: 'Our Services',
