@@ -63,20 +63,12 @@ const Header = () => {
             {/* Language Switcher */}
             <button
               onClick={toggleLanguage}
-              className="flex items-center gap-2 px-3 py-2 rounded-lg transition-all hover:bg-purple-50 border"
+              className="px-4 py-2 rounded-lg transition-all hover:bg-purple-50 border"
               style={{ borderColor: '#d5cde4', backgroundColor: '#f5f6f8' }}
             >
-              {language === 'ar' ? (
-                <>
-                  <USAFlag />
-                  <span className="text-sm font-medium" style={{ color: '#5423c2' }}>EN</span>
-                </>
-              ) : (
-                <>
-                  <SyrianFlag />
-                  <span className="text-sm font-medium" style={{ color: '#5423c2' }}>عربي</span>
-                </>
-              )}
+              <span className="text-sm font-medium" style={{ color: '#5423c2' }}>
+                {language === 'ar' ? 'English' : 'Arabic'}
+              </span>
             </button>
 
             {/* Mobile Menu Button */}
