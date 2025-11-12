@@ -7,27 +7,58 @@ import { Facebook, Linkedin, Instagram } from 'lucide-react';
 const Footer = () => {
   const { language } = useLanguage();
   const t = translations[language];
+  const isRTL = language === 'ar';
 
-  const quickLinks = [
+  const services = [
+    { path: '/services/software-development', label: t.servicesList[0].title },
+    { path: '/services/ai-automation', label: t.servicesList[1].title },
+    { path: '/services/cloud-infrastructure', label: t.servicesList[2].title },
+    { path: '/services/cybersecurity', label: t.servicesList[3].title },
+    { path: '/services/digital-transformation', label: t.servicesList[4].title },
+    { path: '/services/data-analytics', label: t.servicesList[5].title }
+  ];
+
+  const companyLinks = [
     { path: '/about', label: t.nav.about },
-    { path: '/services', label: t.nav.services },
-    { path: '/platform', label: t.nav.platform },
-    { path: '/privacy', label: t.nav.privacy },
-    { path: '/terms', label: t.nav.terms },
-    { path: '/careers', label: t.nav.careers }
+    { path: '/about#faq', label: t.about.faqTitle },
+    { path: '/contact', label: t.nav.contact }
   ];
 
   const socialLinks = [
+    { 
+      name: 'X', 
+      icon: () => (
+        <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+        </svg>
+      ),
+      url: '#' 
+    },
     { name: 'Facebook', icon: Facebook, url: '#' },
     { name: 'LinkedIn', icon: Linkedin, url: '#' },
-    { name: 'Instagram', icon: Instagram, url: '#' }
+    { name: 'Instagram', icon: Instagram, url: '#' },
+    { 
+      name: 'TikTok', 
+      icon: () => (
+        <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+        </svg>
+      ),
+      url: '#' 
+    }
+  ];
+
+  const legalLinks = [
+    { path: '/privacy', label: t.nav.privacy },
+    { path: '/terms', label: t.nav.terms },
+    { path: '/disclaimer', label: isRTL ? 'إخلاء المسؤولية' : 'Disclaimer' }
   ];
 
   return (
-    <footer className="bg-gradient-to-br from-gray-50 to-purple-50 border-t border-gray-200">
+    <footer className="bg-gradient-to-br from-gray-50 via-purple-50/30 to-blue-50/20 border-t border-gray-200">
       <div className="container mx-auto px-4 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
-          {/* Brand */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+          {/* Brand - Left Side */}
           <div className="space-y-4">
             <div className="flex items-center gap-2">
               <svg className="w-10 h-10" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -35,25 +66,39 @@ const Footer = () => {
               </svg>
               <span className="text-xl font-bold" style={{ color: '#5423c2' }}>CoreSY Hub</span>
             </div>
-            <p className="text-sm text-gray-600">{t.footer.tagline}</p>
-            <div className="flex items-center gap-2 text-sm text-gray-600">
-              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-              </svg>
-              <span>{t.contact.location}</span>
-            </div>
+            <p className="text-sm text-gray-600 italic">{t.footer.tagline}</p>
           </div>
 
-          {/* Quick Links */}
+          {/* Services Column */}
           <div>
-            <h3 className="text-lg font-semibold text-gray-900 mb-4">{t.footer.quickLinks}</h3>
+            <h3 className="text-lg font-semibold mb-4" style={{ color: '#5423c2' }}>
+              {t.services.title}
+            </h3>
             <ul className="space-y-2">
-              {quickLinks.map((link) => (
+              {services.map((service) => (
+                <li key={service.path}>
+                  <Link
+                    to={service.path}
+                    className="text-sm text-gray-600 hover:text-purple-600 transition-colors block"
+                  >
+                    {service.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Company Column */}
+          <div>
+            <h3 className="text-lg font-semibold mb-4" style={{ color: '#5423c2' }}>
+              {isRTL ? 'الشركة' : 'Company'}
+            </h3>
+            <ul className="space-y-2">
+              {companyLinks.map((link) => (
                 <li key={link.path}>
                   <Link
                     to={link.path}
-                    className="text-sm text-gray-600 hover:text-purple-600 transition-colors"
+                    className="text-sm text-gray-600 hover:text-purple-600 transition-colors block"
                   >
                     {link.label}
                   </Link>
@@ -62,10 +107,12 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Contact & Social */}
+          {/* Follow Us - Right Side */}
           <div>
-            <h3 className="text-lg font-semibold text-gray-900 mb-4">{t.footer.followUs}</h3>
-            <div className="flex gap-3 mb-4">
+            <h3 className="text-lg font-semibold mb-4" style={{ color: '#5423c2' }}>
+              {t.footer.followUs}
+            </h3>
+            <div className="flex gap-3 flex-wrap">
               {socialLinks.map((social) => {
                 const Icon = social.icon;
                 return (
@@ -74,7 +121,11 @@ const Footer = () => {
                     href={social.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center text-purple-600 hover:bg-purple-200 transition-colors"
+                    className="w-10 h-10 rounded-full flex items-center justify-center transition-all duration-300 hover:scale-110"
+                    style={{ 
+                      backgroundColor: '#d5cde4',
+                      color: '#5423c2'
+                    }}
                     aria-label={social.name}
                   >
                     <Icon className="w-5 h-5" />
@@ -82,16 +133,32 @@ const Footer = () => {
                 );
               })}
             </div>
-            <div className="space-y-2 text-sm text-gray-600">
-              <p>info@coresyhub.com</p>
-              <p>careers@coresyhub.com</p>
-            </div>
           </div>
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-8 border-t border-gray-200 text-center">
-          <p className="text-sm text-gray-600">{t.footer.rights}</p>
+        <div className="pt-6 border-t border-gray-300 flex flex-col md:flex-row justify-between items-center gap-4">
+          {/* Copyright - Left */}
+          <p className="text-sm text-gray-600">
+            © 2025 CoreSY Hub. {isRTL ? 'جميع الحقوق محفوظة' : 'All rights reserved'}.
+          </p>
+
+          {/* Legal Links - Right */}
+          <div className="flex flex-wrap gap-2 text-sm text-gray-600">
+            {legalLinks.map((link, index) => (
+              <React.Fragment key={link.path}>
+                <Link
+                  to={link.path}
+                  className="hover:text-purple-600 transition-colors"
+                >
+                  {link.label}
+                </Link>
+                {index < legalLinks.length - 1 && (
+                  <span className="text-gray-400">|</span>
+                )}
+              </React.Fragment>
+            ))}
+          </div>
         </div>
       </div>
     </footer>
