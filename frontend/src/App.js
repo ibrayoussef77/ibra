@@ -15,6 +15,7 @@ import Contact from "./pages/Contact";
 import Careers from "./pages/Careers";
 import Privacy from "./pages/Privacy";
 import Terms from "./pages/Terms";
+import Disclaimer from "./pages/Disclaimer";
 
 function App() {
   return (
