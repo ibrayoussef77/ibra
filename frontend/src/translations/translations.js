@@ -352,11 +352,11 @@ export const translations = {
       },
       {
         id: 'platform-solutions',
-        title: 'CoreSY Platform Solutions',
-        titleEn: 'CoreSY Platform Solutions',
-        desc: 'A digital platform with five specialized smart applications.',
-        longDesc: 'CoreSY Platform is an integrated suite of smart applications designed to serve multiple sectors. Each application is carefully designed to meet specific needs with high efficiency.',
-        features: ['CoreSY Care - Healthcare', 'CoreSY Beauty - Beauty Services', 'CoreSY Act - Events Management', 'CoreSY Pass - Restaurants & Cafes', 'CoreSY Go - Delivery & Logistics']
+        title: 'Platforms',
+        titleEn: 'Platforms',
+        desc: 'We provide comprehensive platform solutions for businesses and individuals, including the development and management of modern digital platforms that streamline operations and enhance user experience.',
+        longDesc: 'We provide comprehensive platform solutions for businesses and individuals, including the development and management of modern digital platforms that streamline operations, enhance user experience, and seamlessly connect various technical services. Our services include designing innovative platforms, integrating applications and services, and ensuring secure and efficient performance that supports business growth and enables successful digital transformation.',
+        features: ['Innovative custom platform design', 'Multi-application and service integration', 'Secure and reliable performance', 'Comprehensive management and maintenance', 'Scalability and growth capability']
       }
     ],
     platform: {
