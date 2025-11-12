@@ -13,6 +13,7 @@ import FAQ from "./pages/FAQ";
 import Services from "./pages/Services";
 import ServiceDetail from "./pages/ServiceDetail";
 import Platform from "./pages/Platform";
+import CoreSYPlatform from "./pages/CoreSYPlatform";
 import Contact from "./pages/Contact";
 import Careers from "./pages/Careers";
 import Privacy from "./pages/Privacy";
