@@ -22,6 +22,7 @@ function App() {
   return (
     <LanguageProvider>
       <BrowserRouter>
+        <ScrollToTop />
         <div className="App">
           <Header />
           <main>
