@@ -29,11 +29,8 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
           {/* Brand */}
           <div className="space-y-4">
-            <div className="flex items-center gap-2">
-              <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-purple-100 to-purple-200 flex items-center justify-center">
-                <img src="/logo.png" alt="CoreSY Hub" className="w-6 h-6 object-contain" />
-              </div>
-              <span className="text-xl font-bold text-gray-900">CoreSY Hub</span>
+            <div className="rounded-lg overflow-hidden inline-block">
+              <img src="/logo.png" alt="CoreSY Hub" className="w-48 h-auto object-contain" />
             </div>
             <p className="text-sm text-gray-600">{t.footer.tagline}</p>
             <div className="flex items-center gap-2 text-sm text-gray-600">
