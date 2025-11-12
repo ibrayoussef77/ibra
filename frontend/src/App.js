@@ -35,6 +35,7 @@ function App() {
               <Route path="/services" element={<Services />} />
               <Route path="/services/:serviceId" element={<ServiceDetail />} />
               <Route path="/platform" element={<Platform />} />
+              <Route path="/coresy-platform" element={<CoreSYPlatform />} />
               <Route path="/contact" element={<Contact />} />
               <Route path="/careers" element={<Careers />} />
               <Route path="/privacy" element={<Privacy />} />
