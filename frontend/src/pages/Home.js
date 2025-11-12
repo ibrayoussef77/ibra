@@ -30,11 +30,11 @@ const Home = () => {
             {/* Logo with accent image */}
             <div className="flex justify-center mb-6">
               <div className="relative">
-                <div className="w-24 h-24 rounded-2xl bg-gradient-to-br from-purple-100 to-purple-200 flex items-center justify-center shadow-lg">
+                <div className="rounded-2xl shadow-2xl overflow-hidden border-2 border-purple-200">
                   <img 
                     src="/logo.png" 
                     alt="CoreSY Hub" 
-                    className="w-16 h-16 object-contain"
+                    className="w-64 h-auto object-contain"
                   />
                 </div>
                 <Sparkles className="absolute -top-2 -right-2 w-6 h-6 text-purple-600 animate-pulse" />
