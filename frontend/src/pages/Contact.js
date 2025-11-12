@@ -5,25 +5,61 @@ import { Card } from '../components/ui/card';
 import { Button } from '../components/ui/button';
 import { Input } from '../components/ui/input';
 import { Textarea } from '../components/ui/textarea';
-import { MapPin, Mail, Send } from 'lucide-react';
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '../components/ui/select';
+import { Mail, Send } from 'lucide-react';
 import { useToast } from '../hooks/use-toast';
 
 const Contact = () => {
   const { language } = useLanguage();
   const t = translations[language];
   const { toast } = useToast();
+  const isRTL = language === 'ar';
+  
   const [formData, setFormData] = useState({
     name: '',
     email: '',
     subject: '',
+    service: '',
+    otherService: '',
     message: ''
   });
   const [loading, setLoading] = useState(false);
+
+  const services = {
+    ar: [
+      { value: 'software-development', label: 'تطوير البرمجيات' },
+      { value: 'ai-automation', label: 'الذكاء الاصطناعي والأتمتة' },
+      { value: 'cloud-infrastructure', label: 'البنية السحابية' },
+      { value: 'cybersecurity', label: 'الأمن السيبراني' },
+      { value: 'digital-transformation', label: 'استشارات التحول الرقمي' },
+      { value: 'data-analytics', label: 'تحليل البيانات والذكاء التجاري' },
+      { value: 'platforms', label: 'المنصات' },
+      { value: 'other', label: 'أخرى' }
+    ],
+    en: [
+      { value: 'software-development', label: 'Software Development' },
+      { value: 'ai-automation', label: 'AI & Automation' },
+      { value: 'cloud-infrastructure', label: 'Cloud Infrastructure' },
+      { value: 'cybersecurity', label: 'Cybersecurity' },
+      { value: 'digital-transformation', label: 'Digital Transformation Consulting' },
+      { value: 'data-analytics', label: 'Data Analytics & Business Intelligence' },
+      { value: 'platforms', label: 'Platforms' },
+      { value: 'other', label: 'Other' }
+    ]
+  };
 
   const handleChange = (e) => {
     setFormData({
       ...formData,
       [e.target.name]: e.target.value
+    });
+  };
+
+  const handleServiceChange = (value) => {
+    setFormData({
+      ...formData,
+      service: value,
+      otherService: value === 'other' ? formData.otherService : ''
     });
   };
 
@@ -37,7 +73,7 @@ const Contact = () => {
         title: language === 'ar' ? 'تم الإرسال بنجاح' : 'Sent Successfully',
         description: language === 'ar' ? 'سنتواصل معك قريباً' : 'We will contact you soon'
       });
-      setFormData({ name: '', email: '', subject: '', message: '' });
+      setFormData({ name: '', email: '', subject: '', service: '', otherService: '', message: '' });
       setLoading(false);
     }, 1000);
   };
@@ -61,7 +97,7 @@ const Contact = () => {
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div>
                   <label className="block text-sm font-medium text-gray-700 mb-2">
-                    {t.contact.name}
+                    {t.contact.name} <span className="text-red-500">*</span>
                   </label>
                   <Input
                     type="text"
@@ -70,12 +106,13 @@ const Contact = () => {
                     onChange={handleChange}
                     required
                     className="w-full"
+                    style={{ backgroundColor: '#f5f6f8' }}
                   />
                 </div>
 
                 <div>
                   <label className="block text-sm font-medium text-gray-700 mb-2">
-                    {t.contact.email}
+                    {t.contact.email} <span className="text-red-500">*</span>
                   </label>
                   <Input
                     type="email"
@@ -84,6 +121,7 @@ const Contact = () => {
                     onChange={handleChange}
                     required
                     className="w-full"
+                    style={{ backgroundColor: '#f5f6f8' }}
                   />
                 </div>
 
@@ -96,14 +134,50 @@ const Contact = () => {
                     name="subject"
                     value={formData.subject}
                     onChange={handleChange}
-                    required
                     className="w-full"
+                    style={{ backgroundColor: '#f5f6f8' }}
                   />
                 </div>
 
                 <div>
                   <label className="block text-sm font-medium text-gray-700 mb-2">
-                    {t.contact.message}
+                    {isRTL ? 'الخدمة' : 'Service'} <span className="text-red-500">*</span>
+                  </label>
+                  <Select value={formData.service} onValueChange={handleServiceChange} required>
+                    <SelectTrigger className="w-full" style={{ backgroundColor: '#f5f6f8' }}>
+                      <SelectValue placeholder={isRTL ? 'اختر الخدمة' : 'Select a service'} />
+                    </SelectTrigger>
+                    <SelectContent>
+                      {services[language].map((service) => (
+                        <SelectItem key={service.value} value={service.value}>
+                          {service.label}
+                        </SelectItem>
+                      ))}
+                    </SelectContent>
+                  </Select>
+                </div>
+
+                {formData.service === 'other' && (
+                  <div>
+                    <label className="block text-sm font-medium text-gray-700 mb-2">
+                      {isRTL ? 'يرجى التحديد' : 'Please specify'} <span className="text-red-500">*</span>
+                    </label>
+                    <Input
+                      type="text"
+                      name="otherService"
+                      value={formData.otherService}
+                      onChange={handleChange}
+                      required
+                      className="w-full"
+                      style={{ backgroundColor: '#f5f6f8' }}
+                      placeholder={isRTL ? 'اكتب الخدمة المطلوبة' : 'Enter the service you need'}
+                    />
+                  </div>
+                )}
+
+                <div>
+                  <label className="block text-sm font-medium text-gray-700 mb-2">
+                    {t.contact.message} <span className="text-red-500">*</span>
                   </label>
                   <Textarea
                     name="message"
@@ -112,13 +186,15 @@ const Contact = () => {
                     required
                     rows={6}
                     className="w-full"
+                    style={{ backgroundColor: '#f5f6f8' }}
                   />
                 </div>
 
                 <Button
                   type="submit"
                   disabled={loading}
-                  className="w-full bg-purple-600 hover:bg-purple-700 text-white"
+                  className="w-full text-white"
+                  style={{ backgroundColor: '#5423c2' }}
                 >
                   {loading ? (language === 'ar' ? 'جاري الإرسال...' : 'Sending...') : t.contact.send}
                   <Send className="w-5 h-5" />
@@ -129,32 +205,24 @@ const Contact = () => {
             {/* Contact Info */}
             <div className="space-y-6">
               <Card className="p-8 bg-white border-purple-100">
-                <h2 className="text-2xl font-bold text-gray-900 mb-6">{t.contact.info}</h2>
+                <h2 className="text-2xl font-bold mb-6" style={{ color: '#5423c2' }}>
+                  {t.contact.info}
+                </h2>
                 
-                <div className="space-y-4">
-                  <div className="flex items-start gap-4">
-                    <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-purple-100 to-purple-200 flex items-center justify-center flex-shrink-0">
-                      <MapPin className="w-6 h-6 text-purple-600" />
-                    </div>
-                    <div>
-                      <h3 className="font-semibold text-gray-900 mb-1">
-                        {language === 'ar' ? 'العنوان' : 'Address'}
-                      </h3>
-                      <p className="text-gray-600">{t.contact.location}</p>
-                    </div>
+                <div className="flex items-start gap-4">
+                  <div className="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0" style={{ backgroundColor: '#d5cde4' }}>
+                    <Mail className="w-6 h-6" style={{ color: '#5423c2' }} />
                   </div>
-
-                  <div className="flex items-start gap-4">
-                    <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-purple-100 to-purple-200 flex items-center justify-center flex-shrink-0">
-                      <Mail className="w-6 h-6 text-purple-600" />
-                    </div>
-                    <div>
-                      <h3 className="font-semibold text-gray-900 mb-1">
-                        {language === 'ar' ? 'البريد الإلكتروني' : 'Email'}
-                      </h3>
-                      <p className="text-gray-600">info@coresyhub.com</p>
-                      <p className="text-gray-600">careers@coresyhub.com</p>
-                    </div>
+                  <div>
+                    <h3 className="font-semibold text-gray-900 mb-2">
+                      {language === 'ar' ? 'البريد الإلكتروني' : 'Email'}
+                    </h3>
+                    <a 
+                      href="mailto:info@coresyhub.com" 
+                      className="text-gray-600 hover:text-purple-600 transition-colors block"
+                    >
+                      info@coresyhub.com
+                    </a>
                   </div>
                 </div>
               </Card>
@@ -167,6 +235,15 @@ const Contact = () => {
                   {language === 'ar' 
                     ? 'نحن متحمسون للعمل معك. شاركنا تفاصيل مشروعك وسنتواصل معك قريباً لمناقشة كيف يمكننا مساعدتك.'
                     : 'We are excited to work with you. Share your project details and we will contact you soon to discuss how we can help you.'
+                  }
+                </p>
+              </Card>
+
+              <Card className="p-6 border-purple-200" style={{ backgroundColor: '#eeedf4' }}>
+                <p className="text-sm text-gray-600 leading-relaxed">
+                  {isRTL 
+                    ? 'نحن نحترم خصوصيتك. جميع المعلومات المقدمة ستبقى سرية وتستخدم فقط للرد على استفساراتك.'
+                    : 'We respect your privacy. All information provided will remain confidential and used only to respond to your inquiries.'
                   }
                 </p>
               </Card>
