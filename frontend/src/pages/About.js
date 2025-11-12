@@ -99,21 +99,50 @@ const About = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">{t.about.faqTitle}</h2>
+            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+              {isRTL ? 'إجابات شاملة على الأسئلة الأكثر شيوعاً حول خدماتنا وعملياتنا' : 'Comprehensive answers to the most common questions about our services and processes'}
+            </p>
           </div>
           
-          <div className="max-w-3xl mx-auto">
-            <Accordion type="single" collapsible className="space-y-4">
-              {t.faq.map((item, index) => (
-                <AccordionItem key={index} value={`item-${index}`} className="bg-white border border-purple-100 rounded-lg px-6">
-                  <AccordionTrigger className="text-lg font-semibold text-gray-900 hover:text-purple-600">
-                    {item.q}
-                  </AccordionTrigger>
-                  <AccordionContent className="text-gray-700 leading-relaxed">
-                    {item.a}
-                  </AccordionContent>
-                </AccordionItem>
-              ))}
-            </Accordion>
+          <div className="max-w-5xl mx-auto space-y-12">
+            {t.faqCategories.map((category, categoryIndex) => (
+              <div key={categoryIndex}>
+                {/* Category Header */}
+                <div className="mb-6">
+                  <div className="flex items-center gap-3 mb-2">
+                    <div className="w-1 h-8 rounded-full" style={{ backgroundColor: '#5423c2' }}></div>
+                    <h3 className="text-2xl font-bold" style={{ color: '#5423c2' }}>
+                      {category.category}
+                    </h3>
+                  </div>
+                  <div className="h-px bg-gradient-to-r from-purple-200 to-transparent"></div>
+                </div>
+                
+                {/* Questions in Category */}
+                <Accordion type="single" collapsible className="space-y-3">
+                  {category.questions.map((item, qIndex) => (
+                    <AccordionItem 
+                      key={`${categoryIndex}-${qIndex}`} 
+                      value={`item-${categoryIndex}-${qIndex}`} 
+                      className="bg-white border border-purple-100 rounded-lg px-6 hover:border-purple-300 transition-colors"
+                      style={{ backgroundColor: '#f5f6f8' }}
+                    >
+                      <AccordionTrigger className="text-base md:text-lg font-semibold text-gray-900 hover:no-underline">
+                        <span className="flex items-start gap-3 text-left">
+                          <span className="flex-shrink-0 w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold text-white mt-1" style={{ backgroundColor: '#5423c2' }}>
+                            {qIndex + 1}
+                          </span>
+                          <span className="hover:text-purple-600 transition-colors">{item.q}</span>
+                        </span>
+                      </AccordionTrigger>
+                      <AccordionContent className="text-gray-700 leading-relaxed pt-2 pb-4" style={{ marginLeft: isRTL ? '0' : '36px', marginRight: isRTL ? '36px' : '0' }}>
+                        {item.a}
+                      </AccordionContent>
+                    </AccordionItem>
+                  ))}
+                </Accordion>
+              </div>
+            ))}
           </div>
         </div>
       </section>
