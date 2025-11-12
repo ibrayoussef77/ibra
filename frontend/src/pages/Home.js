@@ -30,14 +30,15 @@ const Home = () => {
             {/* Logo with accent image */}
             <div className="flex justify-center mb-6">
               <div className="relative">
-                <div className="rounded-2xl shadow-2xl overflow-hidden border-2 border-purple-200">
-                  <img 
-                    src="/logo.png" 
-                    alt="CoreSY Hub" 
-                    className="w-64 h-auto object-contain"
-                  />
+                <div className="flex flex-col items-center gap-4">
+                  <svg className="w-24 h-24" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50 10C33.43 10 20 23.43 20 40c0 8.5 3.5 16.17 9.17 21.67v8.33c0 2.76 2.24 5 5 5h31.66c2.76 0 5-2.24 5-5v-8.33C76.5 56.17 80 48.5 80 40c0-16.57-13.43-30-30-30zm0 10c11.05 0 20 8.95 20 20s-8.95 20-20 20-20-8.95-20-20 8.95-20 20-20zM35 42c0-8.28 6.72-15 15-15s15 6.72 15 15M40 50c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zm20 0c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM35 65h30M42 70h16" stroke="#5423c2" strokeWidth="2" fill="#5423c2" opacity="0.9"/>
+                  </svg>
+                  <h1 style={{ color: '#5423c2' }} className="text-5xl md:text-6xl font-bold">
+                    CoreSY Hub
+                  </h1>
                 </div>
-                <Sparkles className="absolute -top-2 -right-2 w-6 h-6 text-purple-600 animate-pulse" />
+                <Sparkles className="absolute -top-2 -right-2 w-6 h-6 animate-pulse" style={{ color: '#5423c2' }} />
               </div>
             </div>
 
