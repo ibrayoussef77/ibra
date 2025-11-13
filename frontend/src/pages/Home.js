@@ -1,15 +1,20 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../contexts/LanguageContext';
 import { translations } from '../translations/translations';
-import { ArrowRight, Sparkles, Code, Cloud, Shield, TrendingUp, Users, Lightbulb } from 'lucide-react';
+import { ArrowRight, Code, Cloud, Shield, TrendingUp, Users, Lightbulb, Mail, Zap } from 'lucide-react';
 import { Button } from '../components/ui/button';
 import { Card } from '../components/ui/card';
+import TypewriterText from '../components/TypewriterText';
 
 const Home = () => {
   const { language } = useLanguage();
   const t = translations[language];
   const isRTL = language === 'ar';
+  const [showSlogan, setShowSlogan] = useState(false);
+  const [showDescription, setShowDescription] = useState(false);
+  const [showButtons, setShowButtons] = useState(false);
+  const [showMotivation, setShowMotivation] = useState(false);
 
   const features = [
     { icon: Code, title: isRTL ? 'تطوير متقدم' : 'Advanced Development' },
@@ -18,66 +23,142 @@ const Home = () => {
     { icon: TrendingUp, title: isRTL ? 'نمو مستدام' : 'Sustainable Growth' }
   ];
 
+  const scrollToSection = (sectionId) => {
+    const element = document.getElementById(sectionId);
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
+  React.useEffect(() => {
+    setShowSlogan(true);
+  }, []);
+
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-white via-purple-50/30 to-blue-50/20 py-20 overflow-hidden">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-purple-200/30 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-10 right-10 w-96 h-96 bg-blue-200/20 rounded-full blur-3xl"></div>
+      <section className="relative min-h-screen flex items-center justify-center overflow-hidden" style={{
+        background: 'linear-gradient(135deg, #1a1a2e 0%, #16213e 25%, #0f3460 50%, #533483 75%, #5423c2 100%)'
+      }}>
+        {/* Animated Background Elements */}
+        <div className="absolute inset-0 overflow-hidden">
+          <div className="absolute w-96 h-96 rounded-full opacity-20 animate-pulse" style={{
+            background: 'radial-gradient(circle, #bbadd4 0%, transparent 70%)',
+            top: '10%',
+            left: '5%',
+            animation: 'float 20s ease-in-out infinite'
+          }}></div>
+          <div className="absolute w-64 h-64 rounded-full opacity-20 animate-pulse" style={{
+            background: 'radial-gradient(circle, #d5cde4 0%, transparent 70%)',
+            bottom: '15%',
+            right: '10%',
+            animation: 'float 15s ease-in-out infinite reverse'
+          }}></div>
+          
+          {/* Data Flow Animation */}
+          <svg className="absolute inset-0 w-full h-full opacity-10" style={{ animation: 'pulse 8s ease-in-out infinite' }}>
+            <defs>
+              <linearGradient id="lineGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stopColor="#bbadd4" stopOpacity="0.8" />
+                <stop offset="100%" stopColor="#d5cde4" stopOpacity="0.3" />
+              </linearGradient>
+            </defs>
+            {/* Latakia center point */}
+            <circle cx="30%" cy="50%" r="8" fill="#bbadd4" opacity="0.8">
+              <animate attributeName="r" values="8;12;8" dur="3s" repeatCount="indefinite" />
+            </circle>
+            {/* Syrian cities connections */}
+            <line x1="30%" y1="50%" x2="40%" y2="35%" stroke="url(#lineGradient)" strokeWidth="2" strokeDasharray="5,5">
+              <animate attributeName="stroke-dashoffset" from="0" to="10" dur="2s" repeatCount="indefinite" />
+            </line>
+            <line x1="30%" y1="50%" x2="45%" y2="50%" stroke="url(#lineGradient)" strokeWidth="2" strokeDasharray="5,5">
+              <animate attributeName="stroke-dashoffset" from="0" to="10" dur="2s" repeatCount="indefinite" />
+            </line>
+            <line x1="30%" y1="50%" x2="35%" y2="65%" stroke="url(#lineGradient)" strokeWidth="2" strokeDasharray="5,5">
+              <animate attributeName="stroke-dashoffset" from="0" to="10" dur="2s" repeatCount="indefinite" />
+            </line>
+            {/* Global connections */}
+            <line x1="45%" y1="50%" x2="70%" y2="40%" stroke="url(#lineGradient)" strokeWidth="1.5" strokeDasharray="5,5" opacity="0.6">
+              <animate attributeName="stroke-dashoffset" from="0" to="10" dur="3s" repeatCount="indefinite" />
+            </line>
+            <line x1="45%" y1="50%" x2="75%" y2="60%" stroke="url(#lineGradient)" strokeWidth="1.5" strokeDasharray="5,5" opacity="0.6">
+              <animate attributeName="stroke-dashoffset" from="0" to="10" dur="3s" repeatCount="indefinite" />
+            </line>
+          </svg>
+        </div>
         
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center space-y-8">
-            {/* Logo with accent image */}
-            <div className="flex justify-center mb-6">
-              <div className="relative">
-                <div className="flex flex-col items-center gap-4">
-                  <svg className="w-24 h-24" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M50 10C33.43 10 20 23.43 20 40c0 8.5 3.5 16.17 9.17 21.67v8.33c0 2.76 2.24 5 5 5h31.66c2.76 0 5-2.24 5-5v-8.33C76.5 56.17 80 48.5 80 40c0-16.57-13.43-30-30-30zm0 10c11.05 0 20 8.95 20 20s-8.95 20-20 20-20-8.95-20-20 8.95-20 20-20zM35 42c0-8.28 6.72-15 15-15s15 6.72 15 15M40 50c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zm20 0c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM35 65h30M42 70h16" stroke="#5423c2" strokeWidth="2" fill="#5423c2" opacity="0.9"/>
-                  </svg>
-                  <h1 style={{ color: '#5423c2' }} className="text-5xl md:text-6xl font-bold">
-                    CoreSY Hub
-                  </h1>
-                </div>
-                <Sparkles className="absolute -top-2 -right-2 w-6 h-6 animate-pulse" style={{ color: '#5423c2' }} />
-              </div>
-            </div>
-
-            <h1 className="text-5xl md:text-6xl font-bold text-gray-900 leading-tight">
+            {/* Company Name */}
+            <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 tracking-tight" style={{ fontFamily: "'Inter', 'Cairo', sans-serif" }}>
               CoreSY Hub
             </h1>
             
-            <p className="text-2xl md:text-3xl font-semibold text-purple-600">
-              {t.hero.tagline}
-            </p>
+            {/* Slogan with Typewriter */}
+            {showSlogan && (
+              <div className="text-2xl md:text-4xl font-semibold mb-6" style={{ color: '#d5cde4' }}>
+                <TypewriterText 
+                  text={isRTL ? 'حيث تتحول الأفكار إلى واقع' : 'Where ideas take shape'}
+                  delay={40}
+                  onComplete={() => setShowDescription(true)}
+                />
+              </div>
+            )}
             
-            <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-              {t.hero.description}
-            </p>
+            {/* Description with Typewriter */}
+            {showDescription && (
+              <div className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto leading-relaxed mb-8">
+                <TypewriterText 
+                  text={isRTL 
+                    ? 'نجمع بين الإبداع والتكنولوجيا لصياغة حلول رقمية ذكية تبسط الحياة اليومية وتمكّن نمو الأعمال في سوريا وخارجها.'
+                    : 'We combine creativity and technology to craft intelligent digital solutions that simplify daily life and empower business growth in Syria and beyond.'}
+                  delay={25}
+                  showCursor={false}
+                  onComplete={() => setShowButtons(true)}
+                />
+              </div>
+            )}
 
             {/* CTA Buttons */}
-            <div className="flex flex-wrap gap-4 justify-center pt-4">
-              <Link to="/about">
-                <Button size="lg" className="bg-purple-600 hover:bg-purple-700 text-white px-8">
-                  {t.nav.about}
-                  <ArrowRight className={`w-5 h-5 ${isRTL ? 'rotate-180' : ''}`} />
+            {showButtons && (
+              <div className="flex flex-wrap gap-4 justify-center pt-6 animate-fade-in">
+                <Button 
+                  size="lg" 
+                  onClick={() => scrollToSection('contact-section')}
+                  className="text-white px-8 hover:scale-105 transition-transform"
+                  style={{ backgroundColor: '#bbadd4' }}
+                >
+                  <Mail className="w-5 h-5" />
+                  {isRTL ? 'تواصل معنا' : 'Contact Us'}
                 </Button>
-              </Link>
-              <Link to="/services">
-                <Button size="lg" variant="outline" className="border-purple-600 text-purple-600 hover:bg-purple-50 px-8">
-                  {t.nav.services}
+                <Button 
+                  size="lg" 
+                  onClick={() => scrollToSection('services-section')}
+                  variant="outline"
+                  className="border-2 text-white hover:bg-white/10 px-8 hover:scale-105 transition-transform"
+                  style={{ borderColor: '#d5cde4' }}
+                >
+                  <Zap className="w-5 h-5" />
+                  {isRTL ? 'اكتشف خدماتنا' : 'Explore Our Services'}
                 </Button>
-              </Link>
-              <Link to="/platform">
-                <Button size="lg" variant="outline" className="border-purple-600 text-purple-600 hover:bg-purple-50 px-8">
-                  {t.nav.platform}
-                </Button>
-              </Link>
-              <Link to="/contact">
-                <Button size="lg" variant="outline" className="border-purple-600 text-purple-600 hover:bg-purple-50 px-8">
-                  {t.nav.contact}
-                </Button>
-              </Link>
-            </div>
+              </div>
+            )}
+
+            {/* Motivational Text */}
+            {showButtons && (
+              <div className="pt-12 animate-fade-in" style={{ animationDelay: '500ms' }}>
+                <p className="text-xl md:text-2xl font-semibold text-white/90">
+                  {isRTL ? 'هل أنت جاهز للتحول الرقمي؟' : 'Are you ready for digital transformation?'}
+                </p>
+              </div>
+            )}
+          </div>
+        </div>
+
+        {/* Scroll Indicator */}
+        <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+          <div className="w-6 h-10 rounded-full border-2 border-white/30 flex items-start justify-center p-2">
+            <div className="w-1 h-3 bg-white/50 rounded-full"></div>
           </div>
         </div>
       </section>
