@@ -158,15 +158,16 @@ const Home = () => {
             {/* CTA Buttons */}
             {showButtons && (
               <div className="flex flex-wrap gap-4 justify-center animate-fade-in" style={{ animationDelay: '300ms' }}>
-                <Button 
-                  size="lg" 
-                  onClick={() => scrollToSection('contact-section')}
-                  className="text-white px-8 hover:scale-105 transition-transform"
-                  style={{ backgroundColor: '#bbadd4' }}
-                >
-                  <Mail className="w-5 h-5" />
-                  {isRTL ? 'تواصل معنا' : 'Contact Us'}
-                </Button>
+                <Link to="/contact">
+                  <Button 
+                    size="lg" 
+                    className="text-white px-8 hover:scale-105 transition-transform"
+                    style={{ backgroundColor: '#bbadd4' }}
+                  >
+                    <Mail className="w-5 h-5" />
+                    {isRTL ? 'تواصل معنا' : 'Contact Us'}
+                  </Button>
+                </Link>
                 <Button 
                   size="lg" 
                   onClick={() => scrollToSection('services-section')}
