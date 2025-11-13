@@ -140,7 +140,7 @@ const About = () => {
       </section>
 
       {/* Why Us */}
-      <section className="py-20 bg-white">
+      <section className="py-20" style={{ backgroundColor: '#eeedf4' }}>
         <div className="container mx-auto px-4">
           <div className="max-w-5xl mx-auto">
             <Card className="p-8 md:p-12 border-purple-100" style={{ backgroundColor: '#f5f6f8' }}>
