@@ -39,7 +39,7 @@ const Careers = () => {
                 href="mailto:careers@coresyhub.com"
                 className="inline-block"
               >
-                <Button size="lg" variant="secondary" className="bg-white text-purple-600 hover:bg-gray-100">
+                <Button size="lg" variant="secondary" className="text-purple-600 hover:opacity-90" style={{ backgroundColor: '#eeedf4' }}>
                   careers@coresyhub.com
                   <Mail className="w-5 h-5" />
                 </Button>
