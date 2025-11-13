@@ -125,7 +125,7 @@ const Home = () => {
             {showSlogan && (
               <div className="text-2xl md:text-4xl font-semibold mb-6" style={{ color: '#d5cde4' }}>
                 <TypewriterText 
-                  text={isRTL ? 'حيث الأفكار تتحول إلى واقع' : 'Where ideas take shape'}
+                  text={isRTL ? 'حيث الأفكار تتحول إلى واقع' : 'where ideas take shape'}
                   delay={40}
                   onComplete={() => setShowDescription(true)}
                 />
