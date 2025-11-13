@@ -38,7 +38,7 @@ const Services = () => {
               const Icon = serviceIcons[service.id] || Code;
               return (
                 <Link key={service.id} to={`/services/${service.id}`}>
-                  <Card className="p-8 h-full bg-white border-purple-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
+                  <Card className="p-8 h-full border-purple-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group" style={{ backgroundColor: '#eeedf4' }}>
                     <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-purple-100 to-purple-200 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
                       <Icon className="w-8 h-8 text-purple-600" />
                     </div>
