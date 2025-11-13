@@ -198,7 +198,7 @@ const CoreSYPlatform = () => {
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">{t.ctaTitle}</h2>
             <p className="text-xl text-purple-100 mb-8 leading-relaxed">{t.cta}</p>
             <Link to="/contact">
-              <Button size="lg" className="bg-white hover:bg-gray-100" style={{ color: '#5423c2' }}>
+              <Button size="lg" className="hover:opacity-90" style={{ backgroundColor: '#eeedf4', color: '#5423c2' }}>
                 {t.ctaButton}
                 <Mail className="w-5 h-5" />
               </Button>
