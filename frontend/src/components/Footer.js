@@ -60,7 +60,7 @@ const Footer = () => {
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
           {/* Brand - Left Side */}
-          <div className="space-y-4">
+          <div>
             <Link to="/" className="flex items-center group inline-block">
               <img 
                 src="/logo-new.png" 
@@ -69,7 +69,6 @@ const Footer = () => {
                 style={{ maxWidth: '250px' }}
               />
             </Link>
-            <p className="text-sm text-gray-600 italic">{t.footer.tagline}</p>
           </div>
 
           {/* Services Column */}
