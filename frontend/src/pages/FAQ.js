@@ -45,7 +45,8 @@ const FAQ = () => {
                     <AccordionItem 
                       key={`${categoryIndex}-${qIndex}`} 
                       value={`item-${categoryIndex}-${qIndex}`} 
-                      className="bg-white border border-purple-100 rounded-lg px-6 hover:border-purple-300 transition-colors"
+                      className="border border-purple-100 rounded-lg px-6 hover:border-purple-300 transition-colors"
+                      style={{ backgroundColor: '#eeedf4' }}
                       style={{ backgroundColor: '#f5f6f8' }}
                     >
                       <AccordionTrigger className="text-base md:text-lg font-semibold text-gray-900 hover:no-underline">
