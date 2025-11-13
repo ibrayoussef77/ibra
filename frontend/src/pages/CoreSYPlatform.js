@@ -141,7 +141,7 @@ const CoreSYPlatform = () => {
       <section className="py-20" style={{ backgroundColor: '#eeedf4' }}>
         <div className="container mx-auto px-4">
           <div className="max-w-5xl mx-auto">
-            <Card className="p-8 md:p-12 bg-white border-purple-100">
+            <Card className="p-8 md:p-12 border-purple-100" style={{ backgroundColor: '#eeedf4' }}>
               <div className="flex items-start gap-6 mb-6">
                 <div className="w-16 h-16 rounded-xl flex items-center justify-center flex-shrink-0" style={{ backgroundColor: '#d5cde4' }}>
                   <MapIcon />
