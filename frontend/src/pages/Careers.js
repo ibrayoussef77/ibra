@@ -25,7 +25,7 @@ const Careers = () => {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             {/* Description */}
-            <Card className="p-8 md:p-12 bg-white border-purple-100 mb-12">
+            <Card className="p-8 md:p-12 border-purple-100 mb-12" style={{ backgroundColor: '#eeedf4' }}>
               <p className="text-lg text-gray-700 leading-relaxed text-center">
                 {t.careers.desc}
               </p>
