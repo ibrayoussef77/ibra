@@ -34,6 +34,20 @@ const Home = () => {
     setShowSlogan(true);
   }, []);
 
+  // Reset animations when language changes
+  React.useEffect(() => {
+    setShowSlogan(false);
+    setShowDescription(false);
+    setShowButtons(false);
+    setShowMotivation(false);
+    
+    const timer = setTimeout(() => {
+      setShowSlogan(true);
+    }, 100);
+    
+    return () => clearTimeout(timer);
+  }, [language]);
+
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
