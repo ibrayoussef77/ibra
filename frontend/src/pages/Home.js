@@ -193,10 +193,10 @@ const Home = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
             {t.servicesList.slice(0, 6).map((service, index) => (
               <Link key={service.id} to={`/services/${service.id}`}>
-                <Card className="p-6 h-full hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border-purple-100 bg-white">
-                  <h3 className="text-xl font-bold text-gray-900 mb-3">{service.title}</h3>
-                  <p className="text-gray-600 text-sm leading-relaxed mb-4">{service.desc}</p>
-                  <div className="flex items-center gap-2 text-purple-600 font-medium text-sm">
+                <Card className="p-6 h-full hover:shadow-xl transition-all duration-300 hover:-translate-y-2 bg-white" style={{ borderColor: '#d5cde4' }}>
+                  <h3 className="text-xl font-bold mb-3" style={{ color: '#5423c2' }}>{service.title}</h3>
+                  <p className="text-gray-700 text-sm leading-relaxed mb-4">{service.desc}</p>
+                  <div className="flex items-center gap-2 font-medium text-sm" style={{ color: '#bbadd4' }}>
                     <span>{t.services.learnMore}</span>
                     <ArrowRight className={`w-4 h-4 ${isRTL ? 'rotate-180' : ''}`} />
                   </div>
@@ -207,7 +207,7 @@ const Home = () => {
           
           <div className="text-center">
             <Link to="/services">
-              <Button size="lg" className="bg-purple-600 hover:bg-purple-700 text-white">
+              <Button size="lg" className="text-white hover:opacity-90" style={{ backgroundColor: '#bbadd4' }}>
                 {t.services.title}
                 <ArrowRight className={`w-5 h-5 ${isRTL ? 'rotate-180' : ''}`} />
               </Button>
