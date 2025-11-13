@@ -224,25 +224,6 @@ const Home = () => {
           </div>
         </div>
       </section>
-
-      {/* CTA Section */}
-      <section id="contact-section" className="py-20" style={{ background: 'linear-gradient(135deg, #5423c2 0%, #533483 50%, #bbadd4 100%)' }}>
-        <div className="container mx-auto px-4 text-center">
-          <Users className="w-16 h-16 text-white mx-auto mb-6" />
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
-            {isRTL ? 'هل أنت جاهز للتحول الرقمي؟' : 'Ready for Digital Transformation?'}
-          </h2>
-          <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-            {isRTL ? 'انضم إلى مئات الشركات التي اختارت CoreSY Hub لتحقيق نجاحها الرقمي' : 'Join hundreds of companies that chose CoreSY Hub for their digital success'}
-          </p>
-          <Link to="/contact">
-            <Button size="lg" className="bg-white hover:bg-gray-100" style={{ color: '#5423c2' }}>
-              {t.nav.contact}
-              <Mail className="w-5 h-5" />
-            </Button>
-          </Link>
-        </div>
-      </section>
     </div>
   );
 };
