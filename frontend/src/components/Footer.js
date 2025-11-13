@@ -21,7 +21,7 @@ const Footer = () => {
 
   const companyLinks = [
     { path: '/about', label: t.nav.about },
-    { path: '/about#faq', label: t.about.faqTitle },
+    { path: '/faq', label: 'FAQ' },
     { path: '/contact', label: t.nav.contact }
   ];
 
