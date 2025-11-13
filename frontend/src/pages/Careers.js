@@ -48,7 +48,7 @@ const Careers = () => {
 
             {/* Positions Section */}
             <div className="mt-12 text-center">
-              <Card className="p-8 bg-white border-purple-100">
+              <Card className="p-8 border-purple-100" style={{ backgroundColor: '#eeedf4' }}>
                 <Briefcase className="w-12 h-12 text-purple-600 mx-auto mb-4" />
                 <h3 className="text-xl font-bold text-gray-900 mb-4">{t.careers.positions}</h3>
                 <p className="text-gray-600">
