@@ -22,7 +22,7 @@ const Privacy = () => {
       <section className="py-20 bg-gradient-to-br from-gray-50 to-purple-50/30">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
-            <Card className="p-8 md:p-12 bg-white border-purple-100">
+            <Card className="p-8 md:p-12 border-purple-100" style={{ backgroundColor: '#eeedf4' }}>
               <p className="text-lg text-gray-700 leading-relaxed">
                 {t.privacy.content}
               </p>
