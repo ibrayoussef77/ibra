@@ -124,7 +124,7 @@ const CoreSYPlatform = () => {
       </section>
 
       {/* Introduction */}
-      <section className="py-20 bg-white">
+      <section className="py-20" style={{ backgroundColor: '#eeedf4' }}>
         <div className="container mx-auto px-4">
           <Card className="p-8 md:p-12 border-purple-100" style={{ backgroundColor: '#f5f6f8' }}>
             <div className="flex items-start gap-6">
@@ -155,7 +155,7 @@ const CoreSYPlatform = () => {
       </section>
 
       {/* Applications */}
-      <section className="py-20 bg-white">
+      <section className="py-20" style={{ backgroundColor: '#eeedf4' }}>
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ color: '#5423c2' }}>
