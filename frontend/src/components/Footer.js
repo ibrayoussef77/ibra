@@ -61,12 +61,13 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
           {/* Brand - Left Side */}
           <div className="space-y-4">
-            <div className="flex items-center gap-2">
-              <svg className="w-10 h-10" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M50 10C33.43 10 20 23.43 20 40c0 8.5 3.5 16.17 9.17 21.67v8.33c0 2.76 2.24 5 5 5h31.66c2.76 0 5-2.24 5-5v-8.33C76.5 56.17 80 48.5 80 40c0-16.57-13.43-30-30-30zm0 10c11.05 0 20 8.95 20 20s-8.95 20-20 20-20-8.95-20-20 8.95-20 20-20zM40 50c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zm20 0c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5z" fill="#5423c2"/>
-              </svg>
-              <span className="text-xl font-bold" style={{ color: '#5423c2' }}>CoreSY Hub</span>
-            </div>
+            <Link to="/" className="flex items-center gap-3 group inline-block">
+              <img 
+                src="/logo.png" 
+                alt="CoreSY Hub Logo" 
+                className="h-12 w-auto group-hover:opacity-80 transition-opacity"
+              />
+            </Link>
             <p className="text-sm text-gray-600 italic">{t.footer.tagline}</p>
           </div>
 
