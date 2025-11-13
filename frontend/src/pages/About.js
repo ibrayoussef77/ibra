@@ -166,7 +166,7 @@ const About = () => {
             
             <div className="space-y-4">
               {t.values.map((value, index) => (
-                <Card key={index} className="p-6 bg-white border-purple-100 hover:shadow-lg transition-all duration-300">
+                <Card key={index} className="p-6 border-purple-100 hover:shadow-lg transition-all duration-300" style={{ backgroundColor: '#eeedf4' }}>
                   <div className="flex items-center gap-4">
                     <CheckCircle2 className="w-7 h-7 flex-shrink-0" style={{ color: '#5423c2' }} />
                     <p className="text-lg text-gray-700">{value}</p>
