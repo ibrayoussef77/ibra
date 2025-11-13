@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../contexts/LanguageContext';
 import { translations } from '../translations/translations';
-import { ArrowRight, Code, Cloud, Shield, TrendingUp, Users, Lightbulb, Mail, Zap } from 'lucide-react';
+import { ArrowRight, Code, Cloud, Shield, TrendingUp, Lightbulb, Mail, Zap } from 'lucide-react';
 import { Button } from '../components/ui/button';
 import { Card } from '../components/ui/card';
 import TypewriterText from '../components/TypewriterText';
