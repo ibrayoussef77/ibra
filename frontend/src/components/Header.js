@@ -26,9 +26,10 @@ const Header = () => {
           {/* Logo - Left */}
           <Link to="/" className="flex items-center gap-3 group">
             <img 
-              src="/logo.png" 
+              src="/logo-new.png" 
               alt="CoreSY Hub Logo" 
-              className="h-12 w-auto group-hover:opacity-80 transition-opacity"
+              className="h-20 md:h-24 w-auto group-hover:opacity-90 transition-all duration-300 object-contain"
+              style={{ maxWidth: '250px' }}
             />
           </Link>
 
