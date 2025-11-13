@@ -49,6 +49,14 @@ const Footer = () => {
     }
   ];
 
+  const platformLinks = [
+    { path: '/coresy-platform', label: 'CoreSY Go' },
+    { path: '/coresy-platform', label: 'CoreSY Pass' },
+    { path: '/coresy-platform', label: 'CoreSY Care' },
+    { path: '/coresy-platform', label: 'CoreSY Beauty' },
+    { path: '/coresy-platform', label: 'CoreSY Act' }
+  ];
+
   const legalLinks = [
     { path: '/privacy', label: t.nav.privacy },
     { path: '/terms', label: t.nav.terms },
