@@ -81,9 +81,11 @@ const Footer = () => {
 
           {/* Services Column */}
           <div>
-            <h3 className="text-lg font-semibold mb-4" style={{ color: '#5423c2' }}>
-              {t.services.title}
-            </h3>
+            <Link to="/services" className="inline-block mb-4">
+              <h3 className="text-lg font-semibold hover:opacity-80 transition-opacity cursor-pointer" style={{ color: '#5423c2' }}>
+                {t.services.title}
+              </h3>
+            </Link>
             <ul className="space-y-2">
               {services.map((service) => (
                 <li key={service.path}>
