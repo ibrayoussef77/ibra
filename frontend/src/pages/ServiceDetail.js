@@ -79,7 +79,7 @@ const ServiceDetail = () => {
             </Card>
 
             {/* Features */}
-            <Card className="p-8 md:p-12 bg-white border-purple-100">
+            <Card className="p-8 md:p-12 border-purple-100" style={{ backgroundColor: '#eeedf4' }}>
               <h2 className="text-2xl font-bold text-gray-900 mb-6">
                 {isRTL ? 'المميزات الرئيسية' : 'Key Features'}
               </h2>
