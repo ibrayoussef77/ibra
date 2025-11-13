@@ -66,7 +66,7 @@ const Footer = () => {
   return (
     <footer className="bg-gradient-to-br from-gray-50 via-purple-50/30 to-blue-50/20 border-t border-gray-200">
       <div className="container mx-auto px-4 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 mb-8">
           {/* Brand - Left Side */}
           <div>
             <Link to="/" className="flex items-center group inline-block">
@@ -92,6 +92,25 @@ const Footer = () => {
                     className="text-sm text-gray-600 hover:text-purple-600 transition-colors block"
                   >
                     {service.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* CoreSY Platform Column */}
+          <div>
+            <h3 className="text-lg font-semibold mb-4" style={{ color: '#5423c2' }}>
+              {isRTL ? 'منصة CoreSY' : 'CoreSY Platform'}
+            </h3>
+            <ul className="space-y-2">
+              {platformLinks.map((link, index) => (
+                <li key={index}>
+                  <Link
+                    to={link.path}
+                    className="text-sm text-gray-600 hover:text-purple-600 transition-colors block"
+                  >
+                    {link.label}
                   </Link>
                 </li>
               ))}
