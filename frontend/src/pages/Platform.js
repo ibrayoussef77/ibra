@@ -34,8 +34,16 @@ const Platform = () => {
               const Icon = appIcons[app.id] || Sparkles;
               return (
                 <Card key={app.id} className="p-8 border-purple-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-2" style={{ backgroundColor: '#eeedf4' }}>
-                  <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-purple-100 to-purple-200 flex items-center justify-center mb-6">
-                    <Icon className="w-10 h-10 text-purple-600" />
+                  <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-purple-100 to-purple-200 flex items-center justify-center mb-6 overflow-hidden">
+                    {app.id === 'go' ? (
+                      <img 
+                        src="/coresy-go-icon.png" 
+                        alt="CoreSY Go Icon" 
+                        className="w-full h-full object-cover"
+                      />
+                    ) : (
+                      <Icon className="w-10 h-10 text-purple-600" />
+                    )}
                   </div>
                   <h3 className="text-2xl font-bold text-gray-900 mb-4">{app.name}</h3>
                   <p className="text-gray-700 leading-relaxed">{app.desc}</p>
