@@ -71,7 +71,7 @@ const ServiceDetail = () => {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             {/* Description */}
-            <Card className="p-8 md:p-12 bg-white border-purple-100 mb-8">
+            <Card className="p-8 md:p-12 border-purple-100 mb-8" style={{ backgroundColor: '#eeedf4' }}>
               <h2 className="text-2xl font-bold text-gray-900 mb-6">
                 {isRTL ? 'نظرة عامة' : 'Overview'}
               </h2>
