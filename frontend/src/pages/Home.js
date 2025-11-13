@@ -190,8 +190,8 @@ const Home = () => {
             <p className="text-lg text-gray-700 max-w-2xl mx-auto">{t.services.intro}</p>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-            {t.servicesList.slice(0, 6).map((service, index) => (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8 max-w-7xl mx-auto">
+            {t.servicesList.map((service, index) => (
               <Link key={service.id} to={`/services/${service.id}`}>
                 <Card className="p-6 h-full hover:shadow-xl transition-all duration-300 hover:-translate-y-2 bg-white" style={{ borderColor: '#d5cde4' }}>
                   <h3 className="text-xl font-bold mb-3" style={{ color: '#5423c2' }}>{service.title}</h3>
