@@ -119,9 +119,18 @@ const Home = () => {
               </div>
             )}
 
+            {/* Motivational Text - Above Buttons */}
+            {showButtons && (
+              <div className="pb-6 animate-fade-in">
+                <p className="text-xl md:text-2xl font-semibold text-white/90">
+                  {isRTL ? 'هل أنت جاهز للتحول الرقمي؟' : 'Are you ready for digital transformation?'}
+                </p>
+              </div>
+            )}
+
             {/* CTA Buttons */}
             {showButtons && (
-              <div className="flex flex-wrap gap-4 justify-center pt-6 animate-fade-in">
+              <div className="flex flex-wrap gap-4 justify-center animate-fade-in" style={{ animationDelay: '300ms' }}>
                 <Button 
                   size="lg" 
                   onClick={() => scrollToSection('contact-section')}
@@ -141,15 +150,6 @@ const Home = () => {
                   <Zap className="w-5 h-5" />
                   {isRTL ? 'اكتشف خدماتنا' : 'Explore Our Services'}
                 </Button>
-              </div>
-            )}
-
-            {/* Motivational Text */}
-            {showButtons && (
-              <div className="pt-12 animate-fade-in" style={{ animationDelay: '500ms' }}>
-                <p className="text-xl md:text-2xl font-semibold text-white/90">
-                  {isRTL ? 'هل أنت جاهز للتحول الرقمي؟' : 'Are you ready for digital transformation?'}
-                </p>
               </div>
             )}
           </div>
