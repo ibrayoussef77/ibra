@@ -183,11 +183,11 @@ const Home = () => {
       </section>
 
       {/* Quick Services Preview */}
-      <section className="py-20 bg-gradient-to-br from-gray-50 to-purple-50/30">
+      <section id="services-section" className="py-20" style={{ backgroundColor: '#eeedf4' }}>
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">{t.services.title}</h2>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">{t.services.intro}</p>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ color: '#5423c2' }}>{t.services.title}</h2>
+            <p className="text-lg text-gray-700 max-w-2xl mx-auto">{t.services.intro}</p>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
