@@ -61,11 +61,12 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
           {/* Brand - Left Side */}
           <div className="space-y-4">
-            <Link to="/" className="flex items-center gap-3 group inline-block">
+            <Link to="/" className="flex items-center group inline-block">
               <img 
-                src="/logo.png" 
+                src="/logo-new.png" 
                 alt="CoreSY Hub Logo" 
-                className="h-12 w-auto group-hover:opacity-80 transition-opacity"
+                className="h-20 md:h-24 w-auto group-hover:opacity-90 transition-all duration-300 object-contain"
+                style={{ maxWidth: '250px' }}
               />
             </Link>
             <p className="text-sm text-gray-600 italic">{t.footer.tagline}</p>
