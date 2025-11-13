@@ -216,37 +216,6 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Platform Preview */}
-      <section className="py-20 bg-white">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">{t.platform.title}</h2>
-            <p className="text-lg text-gray-600">{t.platform.subtitle}</p>
-          </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6 mb-8">
-            {t.platformApps.map((app) => (
-              <Card key={app.id} className="p-6 text-center hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border-purple-100">
-                <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-purple-100 to-purple-200 flex items-center justify-center mx-auto mb-4">
-                  <Lightbulb className="w-8 h-8 text-purple-600" />
-                </div>
-                <h3 className="font-bold text-gray-900 mb-2">{app.name}</h3>
-                <p className="text-sm text-gray-600">{app.desc.substring(0, 60)}...</p>
-              </Card>
-            ))}
-          </div>
-          
-          <div className="text-center">
-            <Link to="/platform">
-              <Button size="lg" className="bg-purple-600 hover:bg-purple-700 text-white">
-                {t.platform.title}
-                <ArrowRight className={`w-5 h-5 ${isRTL ? 'rotate-180' : ''}`} />
-              </Button>
-            </Link>
-          </div>
-        </div>
-      </section>
-
       {/* CTA Section */}
       <section id="contact-section" className="py-20" style={{ background: 'linear-gradient(135deg, #5423c2 0%, #533483 50%, #bbadd4 100%)' }}>
         <div className="container mx-auto px-4 text-center">
