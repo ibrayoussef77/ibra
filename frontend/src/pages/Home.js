@@ -42,47 +42,74 @@ const Home = () => {
       }}>
         {/* Animated Background Elements */}
         <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute w-96 h-96 rounded-full opacity-20 animate-pulse" style={{
+          {/* Subtle gradient orbs */}
+          <div className="absolute w-96 h-96 rounded-full opacity-10" style={{
             background: 'radial-gradient(circle, #bbadd4 0%, transparent 70%)',
             top: '10%',
             left: '5%',
             animation: 'float 20s ease-in-out infinite'
           }}></div>
-          <div className="absolute w-64 h-64 rounded-full opacity-20 animate-pulse" style={{
+          <div className="absolute w-64 h-64 rounded-full opacity-10" style={{
             background: 'radial-gradient(circle, #d5cde4 0%, transparent 70%)',
             bottom: '15%',
             right: '10%',
             animation: 'float 15s ease-in-out infinite reverse'
           }}></div>
           
-          {/* Data Flow Animation */}
-          <svg className="absolute inset-0 w-full h-full opacity-10" style={{ animation: 'pulse 8s ease-in-out infinite' }}>
+          {/* Tech Network Visualization */}
+          <svg className="absolute inset-0 w-full h-full opacity-15" style={{ animation: 'pulse 10s ease-in-out infinite' }}>
             <defs>
               <linearGradient id="lineGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stopColor="#bbadd4" stopOpacity="0.8" />
+                <stop offset="0%" stopColor="#bbadd4" stopOpacity="0.6" />
                 <stop offset="100%" stopColor="#d5cde4" stopOpacity="0.3" />
               </linearGradient>
+              <filter id="glow">
+                <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+                <feMerge>
+                  <feMergeNode in="coloredBlur"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
             </defs>
-            {/* Latakia center point */}
-            <circle cx="30%" cy="50%" r="8" fill="#bbadd4" opacity="0.8">
-              <animate attributeName="r" values="8;12;8" dur="3s" repeatCount="indefinite" />
+            
+            {/* Network nodes */}
+            <circle cx="15%" cy="30%" r="4" fill="#bbadd4" opacity="0.6">
+              <animate attributeName="opacity" values="0.4;0.8;0.4" dur="4s" repeatCount="indefinite" />
             </circle>
-            {/* Syrian cities connections */}
-            <line x1="30%" y1="50%" x2="40%" y2="35%" stroke="url(#lineGradient)" strokeWidth="2" strokeDasharray="5,5">
-              <animate attributeName="stroke-dashoffset" from="0" to="10" dur="2s" repeatCount="indefinite" />
+            <circle cx="30%" cy="50%" r="6" fill="#bbadd4" opacity="0.8">
+              <animate attributeName="r" values="6;8;6" dur="3s" repeatCount="indefinite" />
+            </circle>
+            <circle cx="45%" cy="35%" r="4" fill="#d5cde4" opacity="0.6">
+              <animate attributeName="opacity" values="0.4;0.8;0.4" dur="5s" repeatCount="indefinite" />
+            </circle>
+            <circle cx="60%" cy="55%" r="5" fill="#d5cde4" opacity="0.7">
+              <animate attributeName="r" values="5;7;5" dur="4s" repeatCount="indefinite" />
+            </circle>
+            <circle cx="75%" cy="40%" r="4" fill="#eeedf4" opacity="0.6">
+              <animate attributeName="opacity" values="0.3;0.7;0.3" dur="4.5s" repeatCount="indefinite" />
+            </circle>
+            <circle cx="85%" cy="60%" r="4" fill="#eeedf4" opacity="0.5">
+              <animate attributeName="opacity" values="0.3;0.7;0.3" dur="5s" repeatCount="indefinite" />
+            </circle>
+            
+            {/* Connection lines */}
+            <line x1="15%" y1="30%" x2="30%" y2="50%" stroke="url(#lineGradient)" strokeWidth="1" strokeDasharray="4,4" filter="url(#glow)">
+              <animate attributeName="stroke-dashoffset" from="0" to="8" dur="3s" repeatCount="indefinite" />
             </line>
-            <line x1="30%" y1="50%" x2="45%" y2="50%" stroke="url(#lineGradient)" strokeWidth="2" strokeDasharray="5,5">
-              <animate attributeName="stroke-dashoffset" from="0" to="10" dur="2s" repeatCount="indefinite" />
+            <line x1="30%" y1="50%" x2="45%" y2="35%" stroke="url(#lineGradient)" strokeWidth="1" strokeDasharray="4,4" filter="url(#glow)">
+              <animate attributeName="stroke-dashoffset" from="0" to="8" dur="3.5s" repeatCount="indefinite" />
             </line>
-            <line x1="30%" y1="50%" x2="35%" y2="65%" stroke="url(#lineGradient)" strokeWidth="2" strokeDasharray="5,5">
-              <animate attributeName="stroke-dashoffset" from="0" to="10" dur="2s" repeatCount="indefinite" />
+            <line x1="30%" y1="50%" x2="60%" y2="55%" stroke="url(#lineGradient)" strokeWidth="1" strokeDasharray="4,4" filter="url(#glow)">
+              <animate attributeName="stroke-dashoffset" from="0" to="8" dur="4s" repeatCount="indefinite" />
             </line>
-            {/* Global connections */}
-            <line x1="45%" y1="50%" x2="70%" y2="40%" stroke="url(#lineGradient)" strokeWidth="1.5" strokeDasharray="5,5" opacity="0.6">
-              <animate attributeName="stroke-dashoffset" from="0" to="10" dur="3s" repeatCount="indefinite" />
+            <line x1="45%" y1="35%" x2="60%" y2="55%" stroke="url(#lineGradient)" strokeWidth="1" strokeDasharray="4,4" filter="url(#glow)">
+              <animate attributeName="stroke-dashoffset" from="0" to="8" dur="3.8s" repeatCount="indefinite" />
             </line>
-            <line x1="45%" y1="50%" x2="75%" y2="60%" stroke="url(#lineGradient)" strokeWidth="1.5" strokeDasharray="5,5" opacity="0.6">
-              <animate attributeName="stroke-dashoffset" from="0" to="10" dur="3s" repeatCount="indefinite" />
+            <line x1="60%" y1="55%" x2="75%" y2="40%" stroke="url(#lineGradient)" strokeWidth="1" strokeDasharray="4,4" filter="url(#glow)">
+              <animate attributeName="stroke-dashoffset" from="0" to="8" dur="4.2s" repeatCount="indefinite" />
+            </line>
+            <line x1="75%" y1="40%" x2="85%" y2="60%" stroke="url(#lineGradient)" strokeWidth="1" strokeDasharray="4,4" filter="url(#glow)">
+              <animate attributeName="stroke-dashoffset" from="0" to="8" dur="3.6s" repeatCount="indefinite" />
             </line>
           </svg>
         </div>
