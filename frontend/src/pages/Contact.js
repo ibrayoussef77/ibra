@@ -93,7 +93,7 @@ const Contact = () => {
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
             {/* Contact Form */}
-            <Card className="p-8 bg-white border-purple-100">
+            <Card className="p-8 border-purple-100" style={{ backgroundColor: '#eeedf4' }}>
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div>
                   <label className="block text-sm font-medium text-gray-700 mb-2">
@@ -204,7 +204,7 @@ const Contact = () => {
 
             {/* Contact Info */}
             <div className="space-y-6">
-              <Card className="p-8 bg-white border-purple-100">
+              <Card className="p-8 border-purple-100" style={{ backgroundColor: '#eeedf4' }}>
                 <h2 className="text-2xl font-bold mb-6" style={{ color: '#5423c2' }}>
                   {t.contact.info}
                 </h2>
