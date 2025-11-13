@@ -15,7 +15,8 @@ const Footer = () => {
     { path: '/services/cloud-infrastructure', label: t.servicesList[2].title },
     { path: '/services/cybersecurity', label: t.servicesList[3].title },
     { path: '/services/digital-transformation', label: t.servicesList[4].title },
-    { path: '/services/data-analytics', label: t.servicesList[5].title }
+    { path: '/services/data-analytics', label: t.servicesList[5].title },
+    { path: '/services/platform-solutions', label: t.servicesList[6].title }
   ];
 
   const companyLinks = [
