@@ -169,8 +169,16 @@ const CoreSYPlatform = () => {
               return (
                 <Card key={index} className="p-6 border-purple-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-1" style={{ backgroundColor: '#f5f6f8' }}>
                   <div className="flex items-center gap-4 mb-4">
-                    <div className="w-14 h-14 rounded-xl flex items-center justify-center flex-shrink-0" style={{ backgroundColor: '#d5cde4' }}>
-                      <Icon className="w-7 h-7" style={{ color: '#5423c2' }} />
+                    <div className="w-14 h-14 rounded-xl flex items-center justify-center flex-shrink-0 overflow-hidden" style={{ backgroundColor: '#d5cde4' }}>
+                      {app.name === 'CoreSY Go' ? (
+                        <img 
+                          src="/coresy-go-icon.png" 
+                          alt="CoreSY Go Icon" 
+                          className="w-full h-full object-cover"
+                        />
+                      ) : (
+                        <Icon className="w-7 h-7" style={{ color: '#5423c2' }} />
+                      )}
                     </div>
                     <h3 className="text-xl font-bold" style={{ color: '#5423c2' }}>{app.name}</h3>
                   </div>
