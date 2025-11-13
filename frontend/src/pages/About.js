@@ -115,7 +115,7 @@ const About = () => {
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
             {/* Vision */}
-            <Card className="p-8 bg-white border-purple-100 hover:shadow-xl transition-shadow">
+            <Card className="p-8 border-purple-100 hover:shadow-xl transition-shadow" style={{ backgroundColor: '#eeedf4' }}>
               <div className="flex items-center gap-4 mb-6">
                 <div className="w-14 h-14 rounded-xl flex items-center justify-center flex-shrink-0" style={{ backgroundColor: '#d5cde4' }}>
                   <VisionIcon />
@@ -126,7 +126,7 @@ const About = () => {
             </Card>
 
             {/* Mission */}
-            <Card className="p-8 bg-white border-purple-100 hover:shadow-xl transition-shadow">
+            <Card className="p-8 border-purple-100 hover:shadow-xl transition-shadow" style={{ backgroundColor: '#eeedf4' }}>
               <div className="flex items-center gap-4 mb-6">
                 <div className="w-14 h-14 rounded-xl flex items-center justify-center flex-shrink-0" style={{ backgroundColor: '#d5cde4' }}>
                   <RocketIcon />
